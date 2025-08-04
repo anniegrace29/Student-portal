@@ -1,0 +1,6 @@
+Student Details
+Name: Annie Grace. Raavi
+Course: Bsc Data Science
+Suc_code: 2367250329
+Hall Ticket: 7233120605056
+Email_id: anniegrace263@gmail.com
